@@ -1,0 +1,348 @@
+:root{
+    --darkyellow:#dc9219;
+    --red:#c40017;
+    --lightred:rgb(236, 138, 138);
+    --lightgrey: #e7e7e7;
+    --lightbrown:rgb(147, 87, 87);
+    --lightestbrown:rgb(199, 145, 145);
+}
+#navigation{
+    background-color: var(--red);
+}
+#logo-image{
+    width: 65px;
+    position: relative;
+    left: 20px;
+    background: transparent;
+}
+#logo-name{
+    position: relative;
+    left: 5px;
+    font-size: 50px;
+    z-index: 1;
+    color: var(--darkyellow);
+    font-weight: bold;
+    font-family: "Edwardian Script ITC";
+}
+#navbarSupportedContent{
+    position: relative;
+    left: 130px;
+}
+#navbarSupportedContent ul li {
+    padding-left: 20px;
+}
+#form{
+    position: relative;
+    right: 150px;
+}
+#navbarSupportedContent ul li a{
+    color: white;
+    font-size: 20px;
+    position: relative;
+    left: 230px;
+}
+#navbarSupportedContent ul li #nav-all{
+    color: black;
+}
+.btn-outline-success{
+    border: 1px solid white;
+    color: white;
+}
+.btn-outline-success:hover{
+    background-color: white;
+    color: var(--red);
+}
+#nav-all{
+    text-decoration: underline;
+}
+#image-slider{
+    position: relative;
+    bottom: 8px;
+}
+#image-slider img{
+    width: 100%;
+    height: 70vh;
+}
+#image-text{
+    position: absolute;
+    top: 7%;
+    left: 10%;
+    width: 700px;
+    height: 60vh;
+}
+#text01{
+    font-size: 150px;
+    font-family: "Freestyle Script";
+    color: white;
+}
+#text02{
+    font-size: 100px;
+    font-family: "Freestyle Script";
+    color: white;
+    position: relative;
+    bottom: 15%;
+}
+#text03{
+    font-size: 50px;
+    font-family: "Freestyle Script";
+    color: white;
+    position: relative;
+    bottom: 15%;
+    left: 18%;
+}
+#text04{
+    font-size: 45px;
+    font-family: "Freestyle Script";
+    color: white;
+    position: relative;
+    bottom: 15%;
+    left: 10%;
+}
+#all-breakfast-lunch-dinner{
+    display: flex;
+    justify-content: center;
+    background-color: var(--lightred);
+}
+#all-breakfast-lunch-dinner ul{
+    display: flex;
+}
+#all-breakfast-lunch-dinner ul li{
+    list-style-type: none;
+}
+#all-breakfast-lunch-dinner ul li a{
+    text-decoration: none;
+}#navbarSupportedContent ul li a:hover{
+    text-decoration: underline;
+}
+#all-breakfast-lunch-dinner ul li button{
+    width: 220px;
+    height: 5vh;
+    color:brown;
+    font-size: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#all-breakfast-lunch-dinner ul li :hover{
+    background-color: var(--darkyellow);
+    color: white;
+    text-decoration: underline;
+}
+.all-left-radius{
+border-top-left-radius: 50px;
+    border-bottom-left-radius: 50px;    
+}
+#dinner-radius{
+    border-top-right-radius: 50px;
+    border-bottom-right-radius: 50px;
+}
+#all-radius{
+    background-color: var(--red);
+    color: white !important;
+}
+.all-dinner-radius-color{
+    background-color: var(--red);
+    color: white !important;
+    border-top-right-radius: 50px;
+    border-bottom-right-radius: 50px;
+}
+
+#all-food{
+    width: 100%;
+    background-color: var(--lightred);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+#all-food a{
+    text-decoration: none;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.all-food-item{
+    width: 20%;
+    height: 45vh;
+    background-color: var(--lightgrey);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 50px;
+}
+.all-food-class{
+    width: 100%;
+    height: 30vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.all-food-class img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: relative;
+    bottom: 7px;
+}
+.all-food-item p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 160%;
+    color: var(--red);
+    font-weight: bold;
+}
+.all-view-details{
+    width: 50%;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    border-radius: 50px;
+    font-size: 20px;
+    background-color: var(--darkyellow);
+    color: white;
+    
+}
+.all-view-details:hover{
+    text-decoration: underline;
+    color: black;
+    background-color: var(--red);
+}
+/* Recipe CSS */
+
+#recipe-data{
+    width: 100%;
+    height: 70vh;
+    z-index: 1;
+    background-color: yellow;
+}
+#recipe-data img{
+    width: 100%;
+    height: 70vh;
+}
+#recipe-data-text01{
+    display: flex;
+    justify-content: center;
+    font-family: "Freestyle Script";
+    position: relative;
+    bottom: 350px;
+    font-weight: bold;
+    font-size: 100px;
+    color: white;
+}
+#recipe-data-text02{
+    display: flex;
+    justify-content: center;
+    font-family: "Agency FB";
+    position: relative;
+    bottom: 380px;
+    font-weight: bold;
+    font-size: 40px;
+    color: white;
+}
+#recipe-data-details-all{
+    width: 100%;
+    height: 35vh;
+    position: relative;
+    bottom: 225px;
+    display: flex;
+    justify-content: center;
+    background-color: rgb(245, 177, 51);
+    
+}
+.recipe-data-details{
+    width: 20%;
+    height: 35vh;
+    background-color: rgb(255, 225, 169);
+    border-radius: 15px;
+    margin-left: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.recipe-data-details div{
+    display: flex;
+    justify-content: center;
+}
+.recipe-data-details div img{
+    display: flex;
+    justify-content: center;
+    width: 30%;
+    height: 15vh;
+}
+.recipe-data-details .recipe-data-name-heading{
+    font-size: 30px;
+    position: relative;
+    top: 10px;
+    display: flex;
+    justify-content: center;
+}
+#recipe-data-name-dish,#recipe-data-name-cuisine,#recipe-data-name-meal,#recipe-data-name-prep-time{
+    font-size: 25px;
+    display: flex;
+    justify-content: center;
+}
+#recipe-remaining{
+    width: 100%;
+    height: 30vh;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    bottom: 225px;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(245, 177, 51);
+}
+#recipe-rating-box{
+    width: 30%;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    border-radius: 10px;
+    align-items: center;
+    background-color: white;
+}
+#recipe-rating-box img{
+    width: 8%;
+    height: 7vh;
+    position: relative;
+    right: 40px;
+}
+#recipe-rating-box-heading {
+    font-size: 30px;
+    position: relative;
+    right: 20px;
+}
+#recipe-rating-box-text{
+    font-size: 30px;
+    position: relative;
+    top: 5px;
+}
+#recipe-back{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 30%;
+    height: 10vh;
+    position: relative;
+}
+#recipe-back a{
+    width: 80%;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+}
+#recipe-back button{
+    width: 35%;
+    height: 6vh;
+    font-size: 25px;
+    border-radius: 50px;
+    position: relative;
+    background-color: var(--darkyellow);
+    color: white;
+}
+#recipe-back button:hover{
+    text-decoration: underline;
+    background-color: var(--red);
+    color: black;
+}
